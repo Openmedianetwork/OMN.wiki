@@ -1,5 +1,9 @@
 Comments please and could do with some help to turn it into a coherent doc for outreach.
 
+Lots more info here [LINK](http://hamishcampbell.com/en/navigate?p_p_id=148_INSTANCE_2TwY&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_pos=2&p_p_col_count=4&p_r_p_564233524_resetCur=true&p_r_p_564233524_tag=omn)
+
+The above articles are a full outline of the project that needs moving in a structured way onto this wiki and the todo page.
+
 Many people ask what is the Open Media Network (OMN)
 
 For activists it might be useful to see it as a rebooting of a “indymedia” project from were it should have been 5 years ago when it died.
