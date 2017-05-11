@@ -1,1 +1,29 @@
-hhhh
+# User story for the OMN
+
+## Ana and her Cat Pixy
+
+Ana loves her cat Pixie and wants to create a blog with photos and life stories of her cat. All her friends are creating Tumblr accounts but her friend told her about Open Media Network and that she could reach a wider audience. She created a Wordpress site instead. To make her blog more interesting and dynamic she adds some #OMN side bars from catlovers.net using the tags “black and white” “cat” and "fun” so that she can receive new pictures and headlines from other similar websites everyday. Her feed is added back to the catlovers.net aggregator and thus linked to over up to 100 cat sites each time she posted a new story.
+
+## Tabs Blog
+
+Tabs is a writer and journalist who in the past was published in major newspapers. She writes opinion pieces based on current news events.
+
+She keeps her hand in by writing pieces for her blog. She then posts her blog on facebook. Some of her friends share her pieces. Her blog reaches between twenty to a hundred people, mainly her friends.
+
+Tabs knows one of the developers of the Open Media Network. He adds her feed from her blog to the OMN so that when she publishes a new piece the sidebars of all the blogs that are interested in her work are alerted. All someone has to do is click on the link and they will be taken to her site so they can read the new blog post. At the same time her blog will be copied and stored on OMN servers, or noids, so that a backup is always available.
+
+As time goes on more people sees Tabs blog on the sidebar on their blogs. Her viewing figures double over a couple of months. So she decides to reciprocate and adds a sidebar to her blog and links to some other blogs she likes.
+
+She is now a part of the OMN. A number of prominent sites feature her blog and the number of people looking at her blog increase dramatically and keeps growing as the network expands.
+
+Thanks JH
+
+## Lucy
+
+Lucy has an old inactive blog about horses. She now has a Facebook page that she uses for this. Less people are seeing her photos/posts than used to look at her blog. She is annoyed by the nagging adverts asking her to pay for people to see her posts.
+
+Lucy sees an advert on blogging one evening after her art class. Signing up she learns about the Open Media Network. She shows the tutor her old blog and her Facebook page. The tutor encourages her to develop her blog by adding more photographs and written material and encouraging her to link her site to other sites with similar interests. The class tutor gets the students to help each other add a sidebar to their sites using OMN tools. She learns that the side bar is called a “blog role". She soon has a list of local horsey sites and blogs linking off a sidebar. From this class she finds a group of new proto-bloggers to help each other out, they have regular social meetings in her kitchen. Some of them have a lot of internet and IT skills and others are more interested in the content of the blogs. After a few months they setup a local site linking all there blogs together.
+
+A vibrant local online and face to face community starts to emerge and Lucy’s blog gets more and more interest. She hardly looks at Facebook these days.
+
+Thanks John Hoggett
