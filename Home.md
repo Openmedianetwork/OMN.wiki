@@ -4,6 +4,8 @@ Lots more info here [LINK](http://hamishcampbell.com/en/navigate?p_p_id=101_INST
 
 User stories [HERE](https://github.com/Openmedianetwork/OMN/wiki/user-storys)
 
+List of feeds on http://omn.openworlds.info [HERE](https://github.com/tomspost/OMN/wiki)
+
 The above articles are a full outline of the project that needs moving in a structured way onto this wiki and the todo page.
 
 Many people ask what is the Open Media Network (OMN)
