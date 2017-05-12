@@ -12,7 +12,7 @@ She keeps her hand in by writing pieces for her blog. She then posts her blog on
 
 Libby knows one of the developers of the Open Media Network. He adds her feed from her blog to the OMN so that when she publishes a new piece the sidebars of all the blogs that are interested in her work are alerted. All someone has to do is click on the link and they will be taken to her site so they can read the new blog post. At the same time her blog will be copied and stored on OMN servers, or noids, so that a backup is always available.
 
-As time goes on more people sees Tabs blog on the sidebar on their blogs. Her viewing figures double over a couple of months. So she decides to reciprocate and adds a sidebar to her blog and links to some other blogs she likes.
+As time goes on more people sees Libbys blog on the sidebar on their blogs. Her viewing figures double over a couple of months. So she decides to reciprocate and adds a sidebar to her blog and links to some other blogs she likes.
 
 She is now a part of the OMN. A number of prominent sites feature her blog and the number of people looking at her blog increase dramatically and keeps growing as the network expands.
 
