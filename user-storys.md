@@ -2,7 +2,7 @@
 
 ## Jain and her Cat Pixy
 
-Ana loves her cat Pixie and wants to create a blog with photos and life stories of her cat. All her friends are creating Tumblr accounts but her friend told her about Open Media Network and that she could reach a wider audience. She created a Wordpress site instead. To make her blog more interesting and dynamic she adds some #OMN side bars from catlovers.net using the tags “black and white” “cat” and "fun” so that she can receive new pictures and headlines from other similar websites everyday. Her feed is added back to the catlovers.net aggregator and thus linked to over up to 100 cat sites each time she posted a new story.
+Jain loves her cat Pixie and wants to create a blog with photos and life stories of her cat. All her friends are creating Tumblr accounts but her friend told her about Open Media Network and that she could reach a wider audience. She created a Wordpress site instead. To make her blog more interesting and dynamic she adds some #OMN side bars from catlovers.net using the tags “black and white” “cat” and "fun” so that she can receive new pictures and headlines from other similar websites everyday. Her feed is added back to the catlovers.net aggregator and thus linked to over up to 100 cat sites each time she posted a new story.
 
 ## Libby Blog
 
