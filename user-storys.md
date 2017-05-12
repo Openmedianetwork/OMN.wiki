@@ -1,16 +1,16 @@
 # User story for the OMN
 
-## Ana and her Cat Pixy
+## Jain and her Cat Pixy
 
 Ana loves her cat Pixie and wants to create a blog with photos and life stories of her cat. All her friends are creating Tumblr accounts but her friend told her about Open Media Network and that she could reach a wider audience. She created a Wordpress site instead. To make her blog more interesting and dynamic she adds some #OMN side bars from catlovers.net using the tags “black and white” “cat” and "fun” so that she can receive new pictures and headlines from other similar websites everyday. Her feed is added back to the catlovers.net aggregator and thus linked to over up to 100 cat sites each time she posted a new story.
 
-## Tabs Blog
+## Libby Blog
 
-Tabs is a writer and journalist who in the past was published in major newspapers. She writes opinion pieces based on current news events.
+Libby is a writer and journalist who in the past was published in major newspapers. She writes opinion pieces based on current news events.
 
 She keeps her hand in by writing pieces for her blog. She then posts her blog on facebook. Some of her friends share her pieces. Her blog reaches between twenty to a hundred people, mainly her friends.
 
-Tabs knows one of the developers of the Open Media Network. He adds her feed from her blog to the OMN so that when she publishes a new piece the sidebars of all the blogs that are interested in her work are alerted. All someone has to do is click on the link and they will be taken to her site so they can read the new blog post. At the same time her blog will be copied and stored on OMN servers, or noids, so that a backup is always available.
+Libby knows one of the developers of the Open Media Network. He adds her feed from her blog to the OMN so that when she publishes a new piece the sidebars of all the blogs that are interested in her work are alerted. All someone has to do is click on the link and they will be taken to her site so they can read the new blog post. At the same time her blog will be copied and stored on OMN servers, or noids, so that a backup is always available.
 
 As time goes on more people sees Tabs blog on the sidebar on their blogs. Her viewing figures double over a couple of months. So she decides to reciprocate and adds a sidebar to her blog and links to some other blogs she likes.
 
@@ -36,10 +36,10 @@ Jim is a librarian who has always been interested in counter culture. He has spe
 Jasper is a fashernista geek looking to make a iphone app, he see news as a growth area, as a programmer he has no knowledge or skill producing news content so he is looking for existing sources he can find and use. Being a talent programmer he quickly knocks together a “cover flow” interface with a tag highlighting linking structure. He fills his app with content from a mainstream OMN aggregater noid and highlights the tags in the text to give a interface on this data flow. As his app is tool which data freely flows through he can sell it for $2.99 on the apple store. After a number of good reviews he sells 100,000 installs which allows him to give up his day job in the local council tax office.
 
 ## Small business 
-Fabo has a bus in East London converted into a restaurant, he currently has a Facebook page but this only reaches a tiny number of people (3%) who like it. He is a member of London Hackspace were he goes to a workshop on booting up the OMN. Inspired by this he decides to set-up a (OMN) aggregating site covering events and food in East London, he gets a friend to do this for him using drupal and the OMN plug-ins. After spending an evening adding RSS feeds of all the restaurants and venues he can find. The next morning he has a website linking to content that regularly updates. He features his own content on this.
+Flipo has a bus in East London converted into a restaurant, he currently has a Facebook page but this only reaches a tiny number of people (3%) who like it. He is a member of London Hackspace were he goes to a workshop on booting up the OMN. Inspired by this he decides to set-up a (OMN) aggregating site covering events and food in East London, he gets a friend to do this for him using drupal and the OMN plug-ins. After spending an evening adding RSS feeds of all the restaurants and venues he can find. The next morning he has a website linking to content that regularly updates. He features his own content on this.
 
 ## Small website
-Janice has a family history website that she updates regularly. The is a group of history web sites that have setup a OMN aggregater to push out there content to a wider audience, Janice adds her RSS feed to this aggregater and the hits on her site jump immediately each time she publishes new content. She gets help to add a sidebar section on her site with a OMN flow based on the tags “family history” and “research” with this in place she become a member of the OMN and her site becomes more visible to people. She finds her self working with a group of interesting people.
+Jacen has a family history website that she updates regularly. The is a group of history web sites that have setup a OMN aggregater to push out there content to a wider audience, Janice adds her RSS feed to this aggregater and the hits on her site jump immediately each time she publishes new content. She gets help to add a sidebar section on her site with a OMN flow based on the tags “family history” and “research” with this in place she become a member of the OMN and her site becomes more visible to people. She finds her self working with a group of interesting people.
 
 ## Music
 Jeff has a band, he used to get contacts for gigs on myspace and more recently on facebook, but this had been drying up. He has a friend who is setting up a OMN aggregater in Manchester linking to the music seen. Jeff helps them out by becoming a volunteer tag moderator of the data flows, from the inside knowledge of these rich data flows he rebuilds personal connections that help to re-spark his music.
