@@ -42,7 +42,7 @@ Its networking other peoples content in a respectful way to build a network wide
 
 * The content is read (by link) on the original host site, comments are made on the original host site.
 
-* This behaviour can be different for apps were the full content could be read in app. This should be agreed by both partys (can have a opt out tag for this as with many other parts of the network)
+* This behavior can be different for apps were the full content could be read in app. This should be agreed by both parties (can have a opt out tag for this as with many other parts of the network)
 
 * The original source (RSS feed site) is always shown under the content title as a live link
 
@@ -71,7 +71,7 @@ The function of “nodes” will organically grow
 
 As you can see from this publishing is the hardiest job as you need to create the content, second is aggregation as the is much work quality controlling and adding semantic data (tags) to the flow of content.
 
-The easeast to setup and run are the “top” sites to add value to these will be more of a challenge. One way could be to create articles of linking overviews covering stores from the flows – this content can of course be feed back into the lower sites.
+The easiest to setup and run are the “top” sites to add value to these will be more of a challenge. One way could be to create articles of linking overviews covering stores from the flows – this content can of course be feed back into the lower sites.
 
 Every thing links to everything else.
 
@@ -81,7 +81,7 @@ What do these “nodes” do to be part of the OMN?
 
 * This content is brought in vier RSS from external sites and by atompub from OMN sites.
 
-* They can tag/retag this flow of objects to direct it to other nodes/site sidebars.
+* They can tag/re-tag this flow of objects to direct it to other nodes/site sidebars.
 
 * Other sites can get taged based flows (with embed codes if needed) from there chosen “nodes”
 
