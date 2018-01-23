@@ -2,7 +2,7 @@ LINK is a URL to a external doc
 
 D our bookkeeper resigned due to facing a long prison time for a peaceful direct action at a armers fair protest that went wrong. In the end she got a year long suspended sentence which we were all delighted for her not gong to prison. 
 
-The money side of the project had been handled by Richard with D holding the bank account. I had a strong feeling that there were issues with the use of funding over a few years. When D resigned I’ve decided to froze the bank account (no money in or out for both of us) and spent some time going through the account trying to find out what actually had been happening.
+Much of the money side of the project had been handled by Richard with D holding the bank account. I had a strong feeling that there were issues with the use of funding over a few years. When D resigned I’ve decided to froze the bank account (no money in or out for both of us) and spent some time going through the account trying to find out what actually had been happening.
 
 What I found was worrying and drove my fears was that there was a large hole in the working account. What I thought was a healthy positive working balance was in fact the outstanding money to be payed to the Resistance Exhibition (one of the external projects VisiononTV has been supporting). Looking back 3 years none of the funding that Richard has put through the account with his external projects had left any money aside to cover the running costs of Visionontv core which is around £600-800 a year This was agreed before he came on board and stated to him repeatedly over the years since, he has only spoken out about the last few months and is now very vocal since I looked though the accounts.
 
