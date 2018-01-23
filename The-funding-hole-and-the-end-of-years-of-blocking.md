@@ -57,7 +57,8 @@ I'm prepared to pull back, and solve visionOntv's problems in a more measured, b
 I think this can be done amicably, but without your cooperation over this matter, I am ballistic
 
 H. Am happy to have a meeting to discuss this BUT the money to keep the company alive has to be sougted this year. Would be good if you can bring a plan for the meeting.
-I'm very happy to have a meeting too. Let's get the small matter of the fund I passed through votv sorted, and I'm happy to talk about anything, If not, not, and it becomes a purely legal matter.
+
+R. I'm very happy to have a meeting too. Let's get the small matter of the fund I passed through votv sorted, and I'm happy to talk about anything, If not, not, and it becomes a purely legal matter.
 Simple: 171 pounds transferred, and we move on with a modicum of good will, and can ask the questions - what now for visionOntv? etc OR money not transferred, and I wash my hands of the whole thing, and merely look to the shareholders' interests.
 Couldn't be simpler. OK little man woke up. I'm back at 6.30
 
@@ -70,7 +71,8 @@ H. Let's arrange a meeting for next week to go over the accounts.
 I would be delighted to do that, but the remainder of the lipman miliband money must be paid by 18.40. 18.40 goes past, and all meetings are cancelled.
 
 H. Am organising an AGM with the funders.
-OK that doesn't stop my report
+
+R. OK that doesn't stop my report
 We've got a few minutes so I will say a few things because after 18.40 I can't talk to you for legal reasons.
 The only thing on my conscience is that I didn't do this when I first knew about your theft of the account. My excuse is that I thought it would be resolvable amicably. I'm personally very sorry it has come down to this.
 I should warn you that I've been dealing with lawyers a lot recently, and if you misreport anything about me which is defamatory, I will sue.
