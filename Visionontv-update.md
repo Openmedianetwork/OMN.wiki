@@ -8,6 +8,8 @@ What I found was worrying and drove my fears was that there was a large hole in 
 
 From PO undercurrents "The % expenses - spell it out and ask how any business can survive if the core costs are not paid? Undercurrents took 10% of any fund that came through UC to pay for book keeping and other admin."
 
+[CHAT](https://github.com/Openmedianetwork/OMN/wiki/The-funding-hole-and-the-end-of-years-of-blocking) and [Email](https://github.com/Openmedianetwork/OMN/wiki/Email-thread-of-the-split-with-R)
+
 A outline of issues:
 
 There have been problems with the working of the project for a long time.
@@ -29,8 +31,6 @@ Richard is a shareholder of visionontv but he has clearly not been working for v
 * He has strong compromised the remaining funds of the general account, by not contributing for basic running costs, and is now completely out of order.
 
 * He then put a further external funding check (for the RE) through the account without previous warning and after there was an email raising his awareness for the negative funds on Visionontv accounts and outlined the urgent requirement that any external funds should contribute with a percentage to cover running costs. When he was asked to contribute with this percentage he still refused to cover this. Not knowing what to do with this I’ve ended up transferring this funding to him minus the running cost deduction which had clearly been outlined previously.
-
-[CHAT](https://github.com/Openmedianetwork/OMN/wiki/The-funding-hole-and-the-end-of-years-of-blocking) and [Email](https://github.com/Openmedianetwork/OMN/wiki/Email-thread-of-the-split-with-R)
 
 There is now no funding left in the core/shard account. But there is still 10K which was put aside to reboot the tech side of the Visionontv project which I am responsible for. This is clearly labeled and agreed as such. And there is a bit over a thousand £ back wages for me as I stopped paying myself from the original funding months before Richard did. Again clearly labeled and agreed.
 
