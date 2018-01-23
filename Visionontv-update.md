@@ -12,7 +12,7 @@ A outline of issues:
 
 There have been problems with the working of the project for a long time.
 
-The last project I started: Me and Phoenix started and defined the Resistance Exhibition and Richard was brought in ONLY to do the fund-raising part of the project, as I did not trust him to get further involved in the project [LINK](https://github.com/Openmedianetwork/OMN/wiki/What-is-the-history-of-the-activist-expo.) . The outcome of this was the clear end of our working relationship.
+The last project I started: Me and Phoenix started and defined the Resistance Exhibition and Richard was brought in ONLY to do the fund-raising part of the project, as I did not trust him to get further involved in the project [A document I wrote at the time](https://github.com/Openmedianetwork/OMN/wiki/What-is-the-history-of-the-activist-expo.) . The outcome of this was the clear end of our working relationship.
 
 Over the last 2 years it has been hard for me to move forwarded with the rebooting of #openweb due to a strong feeling that any decisions I would make with out him would be used to attack me latter. While the was still money in the main working account he passively aggressively blocked decision making by simply refusesing to address issues.
 
