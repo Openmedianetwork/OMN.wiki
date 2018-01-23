@@ -6,7 +6,7 @@ Much of the money side of the project had been handled by Richard with D holding
 
 What I found was worrying and drove my fears was that there was a large hole in the working account. What I thought was a healthy positive working balance was in fact the outstanding money to be payed to the Resistance Exhibition (one of the external projects VisiononTV has been supporting). Looking back 3 years none of the funding that Richard has put through the account with his external projects had left any money aside to cover the running costs of Visionontv core which is around £600-800 a year This was agreed before he came on board and stated to him repeatedly over the years since, he has only spoken out about the last few months and is now very vocal since I looked though the accounts.
 
-From paulo conner of undercurrents "The % expenses - spell it out and ask how any business can survive if the core costs are not paid? Undercurrents took 10% of any fund that came through UC to pay for book keeping and other admin."
+From PO undercurrents "The % expenses - spell it out and ask how any business can survive if the core costs are not paid? Undercurrents took 10% of any fund that came through UC to pay for book keeping and other admin."
 
 A outline of issues:
 
