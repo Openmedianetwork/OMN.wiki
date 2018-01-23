@@ -1,6 +1,6 @@
 LINK is a URL to a external doc
 
-D our bookkeeper resigned due to facing a long prison time for a peaceful direct action at a armers fair protest that went wrong. In the end she got a year long suspended sentence which we were all delighted for her.
+D our bookkeeper resigned due to facing a long prison time for a peaceful direct action at a armers fair protest that went wrong. In the end she got a year long suspended sentence which we were all delighted for her not gong to prison. 
 
 The money side of the project had been handled by Richard with D holding the bank account. I had a strong feeling that there were issues with the use of funding over a few years. When D resigned I’ve decided to froze the bank account (no money in or out for both of us) and spent some time going through the account trying to find out what actually had been happening.
 
@@ -45,3 +45,5 @@ Hamish
 * There is a working youtube clone code that is now developing that is based on the same technology as the OMN and Mastodon. This is likely to be used for the visionontv video site reboot. Looking at this for the next step.
 
 It  is the right time to reboot the openweb and push out distribution of media work alongside and outside the dotcons of facebook, twitter and youtube and the rest of the closed pay per view siloes. This is the original visionontv project.
+
+[#4opens](http://hamishcampbell.com/en/4opens)
