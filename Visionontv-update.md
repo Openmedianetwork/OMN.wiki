@@ -1,4 +1,4 @@
-LINK is a URL to a external doc
+Trying to record history of project, this is the brack with R
 
 D our bookkeeper resigned due to facing a long prison time for a peaceful direct action at a armers fair protest that went wrong. In the end she got a year long suspended sentence which we were all delighted for her not gong to prison. 
 
