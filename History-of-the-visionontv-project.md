@@ -17,4 +17,4 @@ The “splitting” was around a miscommunication/misunderstanding of what was g
 
 The “brainstorming” lead to the project being renamed visionOntv - just for the funding and outreach - much easier to get funding. Why would anyone be interested in offlinetv and peer2peer technologies all the value was about “owning” online space. That is enclosing the commons was unthinkingly embraced as a good thing - a touch on controlfreekery.
 
-This simple change was the first step to the project losing direction and failing.
+This simple change was the first step to the project losing direction and stalling.
