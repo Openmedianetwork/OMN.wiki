@@ -32,6 +32,8 @@ Richard is a shareholder of visionontv but he has clearly not been working for v
 
 * He then put a further external funding check (for the RE) through the account without previous warning and after there was an email raising his awareness for the negative funds on Visionontv accounts and outlined the urgent requirement that any external funds should contribute with a percentage to cover running costs. When he was asked to contribute with this percentage he still refused to cover this. Not knowing what to do with this I’ve ended up transferring this funding to him minus the running cost deduction which had clearly been outlined previously.
 
+Email sent before he put the check through "Regarding the next batch of funding, made out to Visionontv for the exhibition we could transfer the funds out (with the 10% service fee) if you would like to do that."
+
 There is now no funding left in the core/shard account. But there is still 10K which was put aside to reboot the tech side of the Visionontv project which I am responsible for. This is clearly labeled and agreed as such. And there is a bit over a thousand £ back wages for me as I stopped paying myself from the original funding months before Richard did. Again clearly labeled and agreed.
 
 I am submitting in the next few weeks, a small funding grant to Lush to cover the costs of the Mastodon projects rollouts. 10% of this plus the small amount from the last Richard’s cheque will be sufficient to cover this years' core expense or Visionontv
