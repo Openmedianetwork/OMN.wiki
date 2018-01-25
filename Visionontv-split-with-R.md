@@ -1,6 +1,6 @@
 Trying to record history of project, this is the brack with R
 
-D our bookkeeper resigned due to facing a long prison time for a peaceful direct action at a armers fair protest that went wrong. In the end she got a year long suspended sentence which we were all delighted for her not gong to prison. 
+D our bookkeeper resigned due to facing a long prison time for a peaceful direct action at a arms fair protest that went wrong. In the end she got a year long suspended sentence which we were all delighted for her not going to prison. 
 
 Much of the money side of the project had been handled by Richard with D administering the bank account. I had a strong feeling that there were issues with the use of funding over a few years. When D resigned I’ve decided to froze the bank account (no money in or out for both of us) and spent some time going through the account trying to find out what actually had been happening.
 
