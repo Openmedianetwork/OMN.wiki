@@ -4,7 +4,7 @@ Video https://www.youtube.com/watch?v=wZn4gqLaM2Q&feature=youtu.be
 
 Please watch the video then have a look through these user stories [HERE](https://github.com/Openmedianetwork/OMN/wiki/user-storys)
 
-# Many people ask what is the Open Media Network (OMN)
+### Many people ask what is the Open Media Network (OMN)
 
 For activists it might be useful to see it as a rebooting of a “indymedia” project from were it should have been 5-10 years ago when it died.
 
