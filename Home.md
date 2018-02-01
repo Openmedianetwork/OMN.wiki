@@ -1,14 +1,10 @@
 Comments please and could do with some help to turn it into a coherent doc for outreach.
 
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/wZn4gqLaM2Q" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`
+
 Video https://www.youtube.com/watch?v=wZn4gqLaM2Q&feature=youtu.be
 
-
-
-Lots more info here [LINK](http://hamishcampbell.com/en/navigate?p_p_id=101_INSTANCE_m8lZ&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_564233524_tag=omn&p_r_p_564233524_resetCur=true)
-
-User stories [HERE](https://github.com/Openmedianetwork/OMN/wiki/user-storys)
-
-List of feeds on http://omn.openworlds.info [HERE](https://github.com/tomspost/OMN/wiki)
+Please watch the video then have a look through these user stories [HERE](https://github.com/Openmedianetwork/OMN/wiki/user-storys)
 
 The above articles are a full outline of the project that needs moving in a structured way onto this wiki and the todo page.
 
@@ -112,3 +108,7 @@ There is nothing original in this all the #dotcons are doing this already and th
 I don’t see this as radical, though I see the outcome as revolutionary.
 
 A thought, the #OMN project is based on a understanding of the "geek" and #fashernista problem. If you don't see the issue with these problems your unlikely to see the need for the OMN project. 
+
+Lots more info here [LINK](http://hamishcampbell.com/en/navigate?p_p_id=101_INSTANCE_m8lZ&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_564233524_tag=omn&p_r_p_564233524_resetCur=true)
+
+Current working site list of feeds on http://omn.openworlds.info [HERE](https://github.com/tomspost/OMN/wiki)
