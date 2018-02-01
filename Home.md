@@ -12,7 +12,7 @@ The above articles are a full outline of the project that needs moving in a stru
 
 Many people ask what is the Open Media Network (OMN)
 
-For activists it might be useful to see it as a rebooting of a “indymedia” project from were it should have been 5 years ago when it died.
+For activists it might be useful to see it as a rebooting of a “indymedia” project from were it should have been 5-10 years ago when it died.
 
 A #4opens bounded network motivated by the PGA hallmarks.
 
@@ -22,11 +22,11 @@ User stories
 Link to um (LINK)
 
 Tech
-Its Many websites and a few aggregaters sharing a common open “data soup” built with people to people (trust) based tagging.
+Its Many websites and a few aggregaters instances sharing a common open “data soup” built with people to people (trust) based ([Folksonomy](https://en.wikipedia.org/wiki/Folksonomy)) tagging.
 
 From this human community/data network many “new” radical powerful things can grow.
 
-Its builds KISS from the legacy web (RSS) and moves us into the per2per semantic web (GNU social)
+Its builds KISS from the legacy web (RSS) and moves us into the per2per semantic web (GNU social/[ActivityPub](https://en.wikipedia.org/wiki/ActivityPub))
 
 Thought (LINK)
 
@@ -36,19 +36,19 @@ What is ethical aggregation?
 
 Its networking other peoples content in a respectful way to build a network wide anufe to start to compete with the failing #dotcons
 
-* Sections/sidebars of OMN links should be prominently displayed on each members site, preferably on every page if small.
+* Sections/sidebars of OMN links can be prominently displayed on members site, preferably on every page if small.
 
-* There should be no no-follow tags on valid links to member sites.
+* There should be no no-follow tags on valid links to member sites #geekproblem
 
-* The content is read (by link) on the original host site, comments are made on the original host site.
+* The content is read (by link) on the original hosting site, comments are made on the original hosting site.
 
-* This behavior can be different for apps were the full content could be read in app. This should be agreed by both parties (can have a opt out tag for this as with many other parts of the network)
+* This behavior can be different for apps were the full content could be read in app. This should be agreed by both parties (can have a opt out tag for this as with many other parts of the network) *** needs thought ***
 
 * The original source (RSS feed site) is always shown under the content title as a live link
 
 * (Optional) the tags should be visible under the full article
 
-* For apps no adverts should be placed next to CC non commercial full content (with out agreement), fine to have ads on a page next to links.
+* Working with for profit sites. For apps no adverts should be placed next to CC non commercial full content (with out agreement), fine to have ads on a page next to links. 
 
 * A OMN badge is (optional) next to the link section and/or on the site about page – this can LINK to the OMN aggregate that the site gets its data flow from OR to the OMN project site.
 
@@ -58,66 +58,58 @@ If you haven’t realized yet the aggregating hubs/nodes are the new “indymedi
 
 * Much of the “centralizing” parts of the IMC network are no longer needed as this is inherently a “open” project, rather than a centralizing project. Sites that would like to see them selves as IMC can of course follow these “unneeded” parts if they desire – this will lead to a “natural” grouping of IMC focused sites with in the “open data soup”.
 
-* Existing indymedia sites can continue “outside” the network as their content can be brought in via RSS if sites are interested in it. Just to repeat nobody has to do anything.
+* Existing indymedia sites can continue “outside” the network as their content can be brought in via RSS if sites are interested in it. Just to repeat nobody has to do anything and this is a core value in the project.
 
 * Posting is generally via individual site/blogs, but can be through existent portal/silos like indymedia or existing group sites such as https://www.opendemocracy.net if users prefer to publish on them.
+
 The function of “nodes” will organically grow
 
-* Publishing sites are the source of content these will likely just input a RSS feed up to the next level.
+* Publishing sites are the source of content these will just input a RSS feed, they can display a subject embed flow.
 
-* Aggregating site, these are subjects, locality etc they will take in feeds from publishing sites and output (trusted) quality feeds to the next level.
+* Aggregating site/instances, these are subjects, locality etc they will take in feeds from publishing sites and output (trusted) quality feeds to the next level.
 
-* News/link portals will be regional, national, big subject sites, these will mostly get their trusted feeds from aggregating (middle) sites and a few trusted publishing sites.
+* News/link portals can be regional, national, big subject sites, these will mostly get their trusted feeds from aggregating (middle) sites and a few direct trusted publishing sites.
 
 As you can see from this publishing is the hardiest job as you need to create the content, second is aggregation as the is much work quality controlling and adding semantic data (tags) to the flow of content.
 
-The easiest to setup and run are the “top” sites to add value to these will be more of a challenge. One way could be to create articles of linking overviews covering stores from the flows – this content can of course be feed back into the lower sites.
+The easiest to setup and run are the “top” sites to add value to these will be more of a challenge. One way could be to create articles of linking overviews covering stores from the flows – this content can of course be feed back into the flow sites and give a second bite to the cherry of quality content
 
 Every thing links to everything else.
 
-What do these “nodes” do to be part of the OMN?
+What do these “instances/nodes” do to be part of the OMN?
 
-* They host flows of content based on tags from other OMN sites on subject that interest them.
+* They host flows of content based on tags from other OMN instances on subject that interest them.
 
-* This content is brought in vier RSS from external sites and by atompub from OMN sites.
+* This content is brought in vier RSS from external sites and by flows from OMN sites.
 
-* They can tag/re-tag this flow of objects to direct it to other nodes/site sidebars.
+* They can tag/re-tag this flow of objects to direct it to other nodes/site/instances/sidebars embeds
 
-* Other sites can get taged based flows (with embed codes if needed) from there chosen “nodes”
+* Other sites can get taged based flows (with embed codes if needed) from there chosen nodes/instances
 
-* (Optionally) they can archive this content if they like.
+* (Optionally) they can archive this content if they like so that our history becomes more soled and sustaining.
 
 KISS meta-taging
 
-This will seem stupid to many geeks, lets use simple text “twitter” tags to do the categorization of data objects in the OMN flow.
-
-* @ before a tag means a person, that is, a RSS object with an enclosure that is a file contenting a open “contact” format file.
-
-* # before tag is means a bookmark link to a site, the title will be the link.
-
-(optional) Need a “symbol” for video, audio, photo etc.
+This will seem "stupid" to many geeks, lets use simple text “twitter” tags to do the categorization of data objects in the OMN flow.
 
 These objects are tagged just like any other object and are stored/flow through the network just like text articles.
-
-(optional) Can try having a different publish pages for each format that automatically add these tags?
-
-It would be normal to create a new format to for each part of the OMN and geeks/fashernistas have done this over many times over the last 10 years.
 
 Its KISS "stupid" for good, empowering, "normal" people to work on and create new products/services/connections in a "data common soup"
 
 Geek talk - The future of OMN content flows
 
-What has power is the non branded, non owned, KISS implementation of the #OMN that its not part of the “geek problem” and only tangentially connected to the #fashernista agenda’s.
+What has power is the non branded, non owned, KISS implementation of the #OMN that its not part of the “geekproblem” and only tangentially connected to #fashernista agenda’s.
 
-Move to mobile is key for real growth of atl/grassroots media. This is relatively easy as the will be a “open data pool” of semantically enriched content to dip into for quality new, video and audio content flow for building apps. But content is not king in this case, what has real power is the ability to publish direct from mobiles photos, video, audio and text direct to a node of the OMN (this could also be your source, blog/site/portal) in this we empower a move away from “journalism” on the #dotcons and back onto the “openweb”.
+Move to mobile is now normal for real growth of atl/grassroots media. This is relatively easy as the will be a “open data pool” of semantically enriched content to dip into for quality new, video and audio content flow for building apps. But content is not king in this case, what has real power is the ability to publish direct from mobiles photos, video, audio and text direct to a node of the OMN (this could also be your source, blog/site/portal).
 
-Get people (CMS's) to publish in "markup" (as well at html/corporate silos formats) so that content can be loaded/displayed natively on aggregating sites/apps in the formating of the aggregate site/app and display cross site comments – all from the original host. In this we are not only sharing links we are sharing content and discussion across the OMN.
+{OPTIONAL] Get people (CMS's) to publish in "markup" (as well at html/corporate silos formats) so that content can be loaded/displayed natively on aggregating sites/apps in the formating of the aggregate site/app and display cross site comments – all from the original host. In this we are not only sharing links we are sharing content and discussion across the OMN.
 
+**Conclusion **
 There is nothing original in this all the #dotcons are doing this already and the are many open standards (mark-up being one) that allow this. The originality is in the “just doing it” and the KISS implementation of this push.
 
 I don’t see this as radical, though I see the outcome as revolutionary.
 
-A thought, the #OMN project is based on a understanding of the "geek" and #fashernista problem. If you don't see the issue with these problems your unlikely to see the need for the OMN project. For you the failer we have/live in is "natural" and thus unchangeable... humm not a lot I can do if this is so.
+A thought, the #OMN project is based on a understanding of the "geek" and #fashernista problem. If you don't see the issue with these problems your unlikely to see the need for the OMN project. 
 
 An outline of the OMN 
 
