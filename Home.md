@@ -1,23 +1,16 @@
 Comments please and could do with some help to turn it into a coherent doc for outreach.
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/wZn4gqLaM2Q" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`
-
 Video https://www.youtube.com/watch?v=wZn4gqLaM2Q&feature=youtu.be
 
 Please watch the video then have a look through these user stories [HERE](https://github.com/Openmedianetwork/OMN/wiki/user-storys)
 
-The above articles are a full outline of the project that needs moving in a structured way onto this wiki and the todo page.
-
-Many people ask what is the Open Media Network (OMN)
+# Many people ask what is the Open Media Network (OMN)
 
 For activists it might be useful to see it as a rebooting of a “indymedia” project from were it should have been 5-10 years ago when it died.
 
 A #4opens bounded network motivated by the PGA hallmarks.
 
 At a basic level, Publish once and your article appears in many places linking back to your site/blog.
-
-User stories
-Link to um (LINK)
 
 Tech
 Its Many websites and a few aggregaters instances sharing a common open “data soup” built with people to people (trust) based ([Folksonomy](https://en.wikipedia.org/wiki/Folksonomy)) tagging.
