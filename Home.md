@@ -104,4 +104,6 @@ A thought, the #OMN project is based on a understanding of the "geek" and #fashe
 
 Lots more info here [LINK](http://hamishcampbell.com/en/navigate?p_p_id=101_INSTANCE_m8lZ&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&p_r_p_564233524_tag=omn&p_r_p_564233524_resetCur=true)
 
-Current working site list with active feeds on http://omn.openworlds.info [HERE](https://github.com/tomspost/OMN/wiki)
+Current working site list with active feeds on http://omn.openworlds.info [HERE]
+
+(https://github.com/Openmedianetwork/OMN/wiki/Sites-with-OMN-embeds)
