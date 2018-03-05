@@ -49,7 +49,7 @@ If you haven’t realized yet the aggregating hubs/nodes are the new “indymedi
 
 * Much of the “centralizing” parts of the IMC network are no longer needed as this is inherently a “open” project, rather than a centralizing project. Sites that would like to see them selves as IMC can of course follow these “unneeded” parts if they desire – this will lead to a “natural” grouping of IMC focused sites with in the “open data soup”.
 
-* Existing indymedia sites can continue “outside” the network as their content can be brought in via RSS if sites are interested in it. Just to repeat nobody has to do anything and this is a core value in the project.
+* Existing indymedia sites can continue “alongside” the network as their content can be brought in via RSS if sites are interested in it. Just to repeat nobody has to do anything and this is a core value in the project.
 
 * Posting is generally via individual site/blogs, but can be through existent portal/silos like indymedia or existing group sites such as https://www.opendemocracy.net if users prefer to publish on them.
 
