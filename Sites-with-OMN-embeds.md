@@ -14,23 +14,23 @@ http://www.realitycheckuganda.com/
 
 For "soft rollout" we have embeds on these sites:
 
-    http://sewtosay.blogspot.co.uk
+http://sewtosay.blogspot.co.uk
 
-    http://solutionzone.org.uk
+http://solutionzone.org.uk (offline)
 
-    http://hamishcampbell.com
+http://hamishcampbell.com
 
-    http://www.loveitorloseit.info
+http://www.loveitorloseit.info
 
-    http://visionon.tv
+http://visionon.tv
 
-    http://streetreporter.org
+http://streetreporter.org
 
-    http://ethoelisney.uk/
+http://ethoelisney.uk/
 
-    http://activisttech.org
+http://activisttech.org
 
-    http://openworlds.info
+http://openworlds.info (changed)
 
-    http://www.undercurrents.org
+http://www.undercurrents.org
 
