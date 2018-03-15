@@ -1,4 +1,4 @@
-gitlab.com/chaica/feed2toot
+http://gitlab.com/chaica/feed2toot
 
 https://github.com/blind-coder/rsstootalizer
 
