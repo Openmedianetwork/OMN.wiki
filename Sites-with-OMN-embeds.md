@@ -10,6 +10,7 @@ http://buff.ly/2ln2cDI
 
 ### Hard launch and full roll out coming in the summer.
 
+https://boatingacrosseurope.blogspot.co.uk
 http://www.realitycheckuganda.com/
 
 For "soft rollout" we have embeds on these sites:
