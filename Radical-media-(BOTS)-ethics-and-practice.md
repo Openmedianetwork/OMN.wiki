@@ -1,3 +1,8 @@
+Update:
+The "ethical" bot server is up and running.
+
+please give constructive feedback if your interested.
+
 http://gitlab.com/chaica/feed2toot
 
 https://github.com/blind-coder/rsstootalizer
