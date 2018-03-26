@@ -35,6 +35,7 @@ Q. Pushing out linking to copyright content? Best practice on this.
 
 More...
 
+* you can create RSS feeds on the #dotcons with this service https://zapier.com/app/editor/34715800/nodes/34715803/fields
 
  A.           outline type="rss" text="Corporate Watch" title="Corporate Watch" xmlUrl="http://www.corporatewatch.org/rss.xml" htmlUrl="https://corporatewatch.org"/
            
