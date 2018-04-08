@@ -93,3 +93,14 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * http://www.democracynow.org/podcast-video.xml
 * The Real News
   * http://therealnews.com/rss/therealnewsvideo.rss"
+
+**Setting up a bot:**
+
+* Create a account with the user-name (doamin)@visionon.tv this is a catch all so I can click on the confirm link, chase me up if I don't spot it.
+
+* Login, fill in bio and add image from organization website "this is a (bot) account posting content from LINK TO SITE" then maybe a line about the project a link to this document would be good.
+
+* Be logged into the new account on mastodon and run http://54.38.32.115/ and login with the name of the instances
+
+* 
+
