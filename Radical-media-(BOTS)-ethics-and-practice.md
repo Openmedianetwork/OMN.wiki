@@ -51,7 +51,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * http://www.corporatewatch.org/rss.xml
   * ^ URL BROKEN :(
 * Counterfire Home Page
-  * http://www.counterfire.org/index.php?format=feed&amp;type=rss            
+  * ~~http://www.counterfire.org/index.php?format=feed&amp;type=rss~~
 * subMedia.tv
   * ~~https://sub.media/feed/?post_type=video~~
   * ~~(http://submedia.tv/stimulator/feed/ - OLD URL?)~~
