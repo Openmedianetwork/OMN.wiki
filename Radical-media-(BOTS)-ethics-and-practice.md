@@ -40,6 +40,9 @@ More...?
 ## Bots to create:
 _(strikethrough each url once implemented)_
 
+Sample text to use for bot users:
+"An unofficial (bot) posting content from <user>"
+
 You can create RSS feeds on the #dotcons with this service https://zapier.com/app/editor/34715800/nodes/34715803/fields
 
 ### Activism Instance:
@@ -50,25 +53,35 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * Counterfire Home Page
   * http://www.counterfire.org/index.php?format=feed&amp;type=rss            
 * subMedia.tv
-  * http://submedia.tv/stimulator/feed/            
+  * ~~https://sub.media/feed/?post_type=video~~
+  * ~~(http://submedia.tv/stimulator/feed/ - OLD URL?)~~
 * Globalviews - visionOntv
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeOBvHGGIZRcoaOdhRS3SHzQ
 * friendlyfire
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNyloTx-lgRJzliGeZVoV3_
 * plugandplay
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNKMiIcWV_bjNZgC8WoG63u
+  * _**wait until rate-limiting is implemented**_
 * grassroots
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNLct6PPTSalr-BCVTsT_TV
 * ReelNews
   * https://www.youtube.com/feeds/videos.xml?channel_id=UCKscOBI2Eo5b_R_UbSd799A
 * Earth First! Journal
   * http://earthfirstjournal.org/feed/
+  * _**active 'newswire' but inactive rss feed**_
+    * discovered that a url as follows can be used on their site to create a feed:
+    * "http://earthfirstjournal.org/newswire/search/%20/feed/"
+    * replace %20 with a search term to limit. Currently this looks for a space ' ' as a hacky catchall
 * headmix
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
 * MULE
   * http://manchestermule.com/feed
 
 ### Campaign Instance:
+* Novaramedia
+  * ~~http://novaramedia.com/feed/~~
+* Open Rights Group
+  * ~~https://www.openrightsgroup.org/feed.rss~~
 * Real Media - The News You Don't See
   * http://realmedia.press/author/realmediarealnews/feed/
 * New Internationalist
