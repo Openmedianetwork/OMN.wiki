@@ -83,7 +83,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * Open Rights Group
   * ~~https://www.openrightsgroup.org/feed.rss~~
 * Real Media - The News You Don't See
-  * http://realmedia.press/author/realmediarealnews/feed/
+  * ~~http://realmedia.press/author/realmediarealnews/feed/~~
 * New Internationalist
   * http://www.newint.org/rss/index.xml
 * Red Pepper
@@ -109,11 +109,15 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 
 **Setting up a bot:**
 
-* Create a account with the user-name (doamin)@visionon.tv this is a catch all so I can click on the confirm link, chase me up if I don't spot it.
+* Create a account with the user-name (domain)@visionon.tv this is a catch all so I can click on the confirm link, chase me up if I don't spot it.
 
-* Login, fill in bio and add image from organization website "this is a (bot) account posting content from LINK TO SITE" then maybe a line about the project a link to this document would be good.
+* Login, fill in bio and add image from organization website "an unofficial (bot) account posting content from LINK TO SITE" then maybe a line about the project a link to this document would be good.
 
 * Be logged into the new account on mastodon and run http://54.38.32.115/ and login with the name of the instances
 
-* 
+  * Use ' - {Title} {Link}\n\n' for the bot filter
+
+  * Use '#omn #**[bot-username]**' for the digest signature
+
+  * Default set up to use digest feature, with max 5 posts per toot
 
