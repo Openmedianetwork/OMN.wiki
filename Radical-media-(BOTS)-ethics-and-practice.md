@@ -117,7 +117,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 
   * Use ' - {Title} {Link}\n\n' for the bot filter
 
-  * Use '#omn #**[bot-username]**' for the digest signature
+  * Use '#omn #_[bot-username]_' for the digest signature
 
   * Default set up to use digest feature, with max 5 posts per toot
 
