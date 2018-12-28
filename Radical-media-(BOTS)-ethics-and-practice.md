@@ -85,7 +85,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * Real Media - The News You Don't See
   * ~~http://realmedia.press/author/realmediarealnews/feed/~~
 * New Internationalist
-  * http://www.newint.org/rss/index.xml
+  * ~~http://www.newint.org/rss/index.xml~~
 * Red Pepper
   * http://www.redpepper.org.uk/feed
 * The Bristol Cable
