@@ -67,11 +67,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * ReelNews
   * https://www.youtube.com/feeds/videos.xml?channel_id=UCKscOBI2Eo5b_R_UbSd799A
 * Earth First! Journal
-  * http://earthfirstjournal.org/feed/
-  * _**active 'newswire' but inactive rss feed**_
-    * discovered that a url as follows can be used on their site to create a feed:
-    * "http://earthfirstjournal.org/newswire/search/%20/feed/"
-    * replace %20 with a search term to limit. Currently this looks for a space ' ' as a hacky catchall
+  * ~~https://earthfirstjournal.org/newswire/feed/~~
 * headmix
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
 * MULE
