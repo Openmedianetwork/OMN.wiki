@@ -87,6 +87,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * The Bristol Cable
   * http://thebristolcable.org/feed/
 * tabitha troughton
+  * _this is a protected wordpress so not likely we can access the feed_
   * http://tabithatroughton.wordpress.com/feed/
 * MayDay Rooms
   * http://maydayrooms.org/feed/
