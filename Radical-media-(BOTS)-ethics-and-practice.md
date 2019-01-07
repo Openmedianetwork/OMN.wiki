@@ -95,8 +95,8 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * ~~http://maydayrooms.org/event/feed/~~
 * visionOntv
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkePSHESG5nLiRXOvQas3ZEy9
-* Welfare Weekly [**awaiting email confirmation**]
-  * http://feeds.feedburner.com/welfareweekly
+* Welfare Weekly
+  * ~~https://welfareweekly.com/feed/~~
 * The Real News Network [**awaiting email confirmation**]
   * https://therealnews.com/feed/feed1/
 * STRIKE!
