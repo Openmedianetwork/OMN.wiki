@@ -84,8 +84,8 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * ~~https://newint.org/rss.xml~~
 * Red Pepper
   * ~~https://www.redpepper.org.uk/feed~~
-* The Bristol Cable [**awaiting email confirmation**]
-  * http://thebristolcable.org/feed/
+* The Bristol Cable
+  * ~~http://thebristolcable.org/feed/~~
 * tabitha troughton
   * _this is a protected wordpress so not likely we can access the feed_
   * http://tabithatroughton.wordpress.com/feed/
