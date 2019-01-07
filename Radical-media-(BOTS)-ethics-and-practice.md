@@ -114,7 +114,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * Be logged into the new account on mastodon and run http://54.38.32.115/ and login with the name of the instances
   * Do not have any trailing '/' at the end of the url (this is just for consistency until backend code takes care of it). 
 
-  * Use ' - {Title} {Link}\n\n' for the bot filter
+  * Use '- {Title} {Link}\n\n' for the bot filter
 
   * Use '#omn #_[bot-username]_' for the digest signature
 
