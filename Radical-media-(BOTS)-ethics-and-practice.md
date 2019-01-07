@@ -89,10 +89,10 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * tabitha troughton
   * _this is a protected wordpress so not likely we can access the feed_
   * http://tabithatroughton.wordpress.com/feed/
-* MayDay Rooms [**awaiting email confirmation**]
+* MayDay Rooms
   * currently looking at making a feed from their events (which are future-dated)
     * not sure how this will work out, but probably fine
-  * http://maydayrooms.org/event/feed/
+  * ~~http://maydayrooms.org/event/feed/~~
 * visionOntv
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkePSHESG5nLiRXOvQas3ZEy9
 * Welfare Weekly [**awaiting email confirmation**]
