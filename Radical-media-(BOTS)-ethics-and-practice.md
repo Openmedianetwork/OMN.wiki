@@ -84,27 +84,26 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * ~~https://newint.org/rss.xml~~
 * Red Pepper
   * ~~https://www.redpepper.org.uk/feed~~
-* The Bristol Cable
+* The Bristol Cable [**awaiting email confirmation**]
   * http://thebristolcable.org/feed/
 * tabitha troughton
   * _this is a protected wordpress so not likely we can access the feed_
   * http://tabithatroughton.wordpress.com/feed/
-* MayDay Rooms
+* MayDay Rooms [**awaiting email confirmation**]
   * currently looking at making a feed from their events (which are future-dated)
     * not sure how this will work out, but probably fine
   * http://maydayrooms.org/event/feed/
 * visionOntv
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkePSHESG5nLiRXOvQas3ZEy9
-* Welfare Weekly
+* Welfare Weekly [**awaiting email confirmation**]
   * http://feeds.feedburner.com/welfareweekly
-* The Real News Network
-  * http://therealnews.com/rss/therealnews.rss
+* The Real News Network [**awaiting email confirmation**]
+  * https://therealnews.com/feed/feed1/
 * STRIKE!
   * http://www.strikemag.org/feed/
-* Democracy Now! Video
+  * ^ URL BROKEN :(
+* Democracy Now! Video [**awaiting email confirmation**]
   * http://www.democracynow.org/podcast-video.xml
-* The Real News
-  * http://therealnews.com/rss/therealnewsvideo.rss"
 
 **Setting up a bot:**
 
