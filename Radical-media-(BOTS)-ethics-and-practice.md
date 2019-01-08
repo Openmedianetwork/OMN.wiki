@@ -71,6 +71,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
 * MULE
   * http://manchestermule.com/feed
+  * ^ **No news since 2015!**
 
 ### Campaign Instance:
 * Novaramedia
