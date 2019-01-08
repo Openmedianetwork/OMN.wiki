@@ -97,13 +97,15 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkePSHESG5nLiRXOvQas3ZEy9
 * Welfare Weekly
   * ~~https://welfareweekly.com/feed/~~
-* The Real News Network [**awaiting email confirmation**]
-  * https://therealnews.com/feed/feed1/
+* The Real News Network
+  * ~~https://therealnews.com/feed/feed1/~~
 * STRIKE!
   * http://www.strikemag.org/feed/
   * ^ URL BROKEN :(
-* Democracy Now! Video [**awaiting email confirmation**]
+* Democracy Now! Video
+  * ~~https://www.democracynow.org/democracynow.rss~~
   * http://www.democracynow.org/podcast-video.xml
+  * ^ not sure yet if should use the above video podcast as well or instead of the straight rss
 
 **Setting up a bot:**
 
