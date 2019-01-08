@@ -58,6 +58,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeOBvHGGIZRcoaOdhRS3SHzQ
 * friendlyfire
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNyloTx-lgRJzliGeZVoV3_
+  * ^ **Dead link - not sure how to find to find more information (friendlyfire is too broad a search term}**
 * plugandplay
   * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNKMiIcWV_bjNZgC8WoG63u
   * _**wait until rate-limiting is implemented**_
