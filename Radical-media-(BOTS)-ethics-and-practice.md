@@ -54,22 +54,23 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * subMedia.tv
   * ~~https://sub.media/feed/?post_type=video~~
   * ~~(http://submedia.tv/stimulator/feed/ - OLD URL?)~~
-* Globalviews - visionOntv
-  * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeOBvHGGIZRcoaOdhRS3SHzQ
-* friendlyfire
-  * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNyloTx-lgRJzliGeZVoV3_
-  * ^ **Dead link - does this also belong to visionontv?**
-* plugandplay
-  * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNKMiIcWV_bjNZgC8WoG63u
-  * _**wait until rate-limiting is implemented**_
-* grassroots
-  * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNLct6PPTSalr-BCVTsT_TV
+* visionOnTV
+  * Globalviews
+    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeOBvHGGIZRcoaOdhRS3SHzQ
+  * friendlyfire
+    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNyloTx-lgRJzliGeZVoV3_
+    * ^ **Dead link - does this also belong to visionontv?**
+  * plugandplay
+    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNKMiIcWV_bjNZgC8WoG63u
+    * _**wait until rate-limiting is implemented**_
+  * grassroots
+    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNLct6PPTSalr-BCVTsT_TV
+  * headmix
+    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
 * ReelNews
   * https://www.youtube.com/feeds/videos.xml?channel_id=UCKscOBI2Eo5b_R_UbSd799A
 * Earth First! Journal
   * ~~https://earthfirstjournal.org/newswire/feed/~~
-* headmix
-  * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
 * MULE
   * http://manchestermule.com/feed
   * ^ **No news since 2015!**
