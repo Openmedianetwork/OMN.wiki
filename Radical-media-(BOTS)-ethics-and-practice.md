@@ -70,7 +70,7 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * ReelNews [**awaiting email confirmation**]
   * ~~https://reelnews.co.uk/feed/~~
   * ~~https://www.youtube.com/feeds/videos.xml?channel_id=UCKscOBI2Eo5b_R_UbSd799A~~
-  * ^ **can we remove the youtube feed?**
+  * ^ **currently not using the youtube feed (same links, different format)**
 * Earth First! Journal
   * ~~https://earthfirstjournal.org/newswire/feed/~~
 * MULE
