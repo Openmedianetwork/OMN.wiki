@@ -68,7 +68,9 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * headmix
     * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
 * ReelNews [**awaiting email confirmation**]
-  * https://reelnews.co.uk/feed/
+  * ~~https://reelnews.co.uk/feed/~~
+  * ~~https://www.youtube.com/feeds/videos.xml?channel_id=UCKscOBI2Eo5b_R_UbSd799A~~
+  * ^ **can we remove the youtube feed?**
 * Earth First! Journal
   * ~~https://earthfirstjournal.org/newswire/feed/~~
 * MULE
