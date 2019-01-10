@@ -55,18 +55,18 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * ~~https://sub.media/feed/?post_type=video~~
   * ~~(http://submedia.tv/stimulator/feed/ - OLD URL?)~~
 * visionOnTV
-  * Globalviews [**awaiting email confirmation**]
-    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeOBvHGGIZRcoaOdhRS3SHzQ
+  * Globalviews
+    * ~~https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeOBvHGGIZRcoaOdhRS3SHzQ~~
   * friendlyfire
     * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNyloTx-lgRJzliGeZVoV3_
     * ^ **Dead link - does this also belong to visionontv?**
-  * plugandplay [**awaiting email confirmation**]
-    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNKMiIcWV_bjNZgC8WoG63u
-    * _**wait until rate-limiting is implemented**_
-  * grassroots [**awaiting email confirmation**]
-    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNLct6PPTSalr-BCVTsT_TV
-  * headmix [**awaiting email confirmation**]
-    * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf
+  * plugandplay
+    * ~~https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNKMiIcWV_bjNZgC8WoG63u~~
+    * ~~_**wait until rate-limiting is implemented**_~~
+  * grassroots
+    * ~~https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeNLct6PPTSalr-BCVTsT_TV~~
+  * headmix
+    * ~~https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkeP2aBb2kSqOa-xZ9E8goDKf~~
 * ReelNews
   * ~~https://reelnews.co.uk/feed/~~
   * ~~https://www.youtube.com/feeds/videos.xml?channel_id=UCKscOBI2Eo5b_R_UbSd799A~~
@@ -97,8 +97,8 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * currently looking at making a feed from their events (which are future-dated)
     * not sure how this will work out, but probably fine
   * ~~http://maydayrooms.org/event/feed/~~
-* visionOntv [**awaiting email confirmation**]
-  * https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkePSHESG5nLiRXOvQas3ZEy9
+* visionOntv
+  * ~~https://www.youtube.com/feeds/videos.xml?playlist_id=PLTGrPEmtUkePSHESG5nLiRXOvQas3ZEy9~~
 * Welfare Weekly
   * ~~https://welfareweekly.com/feed/~~
 * The Real News Network
