@@ -76,6 +76,8 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * MULE
   * http://manchestermule.com/feed
   * ^ **No news since 2015!**
+* DoubleDown
+  * https://www.doubledown.news
 
 ### Campaign Instance:
 * Novaramedia
