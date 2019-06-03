@@ -77,9 +77,8 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * http://manchestermule.com/feed
   * ^ **No news since 2015!**
 * DoubleDown
-  * https://www.doubledown.news
-  * hosted on squarespace - use '?format=rss' at the end of url to get feed
-    * i.e. https://www.doubledown.news/watch?format=rss
+  * ~~https://www.doubledown.news/watch?format=rss~~
+  * hosted on squarespace - use '?format=rss' at the end of url to get feed of any page
 
 ### Campaign Instance:
 * Novaramedia
@@ -122,9 +121,9 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
 * Login, fill in bio and add image from organization website "an unofficial (bot) account posting content from LINK TO SITE" then maybe a line about the project a link to this document would be good.
 
 * Be logged into the new account on mastodon and run http://54.38.32.115/ and login with the name of the instances
-  * Do not have any trailing '/' at the end of the url (this is just for consistency until backend code takes care of it). 
+  * ~~Do not have any trailing '/' at the end of the url (this is just for consistency until backend code takes care of it).~~
 
-  * Use '- {Title} {Link}\n\n' for the bot filter
+  * Use '- {Title} {Link}\n\n' for the bot "Format"
 
   * Use '#omn #_[bot-username]_' for the digest signature
 
