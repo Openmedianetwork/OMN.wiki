@@ -78,6 +78,8 @@ You can create RSS feeds on the #dotcons with this service https://zapier.com/ap
   * ^ **No news since 2015!**
 * DoubleDown
   * https://www.doubledown.news
+  * hosted on squarespace - use '?format=rss' at the end of url to get feed
+    * i.e. https://www.doubledown.news/watch?format=rss
 
 ### Campaign Instance:
 * Novaramedia
